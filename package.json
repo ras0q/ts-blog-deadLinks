@@ -17,9 +17,9 @@
     "express": "^4.17.1",
     "form-data": "^4.0.0",
     "fs-extra": "^9.1.0",
-    "node-fetch": "^2.6.1",
+    "node-fetch": "^3.3.2",
     "path": "^0.12.7",
-    "puppeteer": "^9.0.0",
+    "puppeteer": "^25.8.0",
     "sitemapper": "^3.1.12"
   },
   "devDependencies": {
